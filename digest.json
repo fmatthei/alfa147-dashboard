@@ -1,28 +1,29 @@
 {
-  "generated_at": "2026-11-30",
+  "generated_at": "2026-12-02",
   "vehicle": {
     "label": "Alfa Romeo 147",
     "current_km": 134636,
     "km_recorded_date": "2026-11-20"
   },
   "summary": {
-    "overdue_count": 0,
-    "soon_count": 2,
+    "overdue_count": 1,
+    "soon_count": 1,
     "pending_parts_count": 0,
     "open_issues_count": 3
   },
-  "overdue": [],
-  "due_soon": [
+  "overdue": [
     {
       "id": "tire-pressure",
       "name": "Presión neumáticos",
-      "label": "due in 1d",
+      "label": "1d overdue",
       "due": "2026-12-01"
-    },
+    }
+  ],
+  "due_soon": [
     {
       "id": "top-up-oil",
       "name": "Rellenar Aceite",
-      "label": "due in 22d",
+      "label": "due in 20d",
       "due": "2026-12-22"
     }
   ],
