@@ -160,9 +160,9 @@
     },
     {
       "id": "body-panel-left",
-      "name": "Lado izquierdo (carrocería)",
+      "name": "Desabollar",
       "status": "evaluate",
-      "notes": "Evaluate whether repair is worth it"
+      "notes": "Tapabarro delantero piloto · Puerta maleta lado copiloto · Lado copiloto altura asiento trasero · Revisar piquetes menores"
     },
     {
       "id": "clutch-kit",
