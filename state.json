@@ -155,8 +155,8 @@
     {
       "id": "front-bumper",
       "name": "Parachoques delantero",
-      "status": "open",
-      "notes": "2026-11-30: en el taller del Chico Kokaly. Pintan un parachoques de repuesto y lo instalan."
+      "status": "resolved",
+      "notes": "2026-12-05: reparado y pintado en el taller del Chico Kokaly (parachoques de repuesto)."
     },
     {
       "id": "body-panel-left",
@@ -212,7 +212,7 @@
   "service_log_source": "Google Sheet bitácora (manual entries, not duplicated here — this state.json tracks status/cadence, not full history)",
   "meta": {
     "schema_version": 1,
-    "last_updated": "2026-11-30",
+    "last_updated": "2026-12-05",
     "names_language": "es"
   },
   "fuel_log": [
