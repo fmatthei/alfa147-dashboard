@@ -193,6 +193,12 @@
       "name": "Parlantes delanteros (revisar)",
       "status": "resolved",
       "notes": "Conexión reparada en el taller el 2026-10-22."
+    },
+    {
+      "id": "paint-polish",
+      "name": "Pulido capó y techo",
+      "status": "resolved",
+      "notes": "2026-12-06: pulido con productos Sonax en zonas con mucho desgaste por el sol."
     }
   ],
   "oil_consumption_log": [
@@ -212,7 +218,7 @@
   "service_log_source": "Google Sheet bitácora (manual entries, not duplicated here — this state.json tracks status/cadence, not full history)",
   "meta": {
     "schema_version": 1,
-    "last_updated": "2026-12-05",
+    "last_updated": "2026-12-07",
     "names_language": "es"
   },
   "fuel_log": [
