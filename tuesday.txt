@@ -1,6 +1,6 @@
 TITLE|1 overdue · 1 due soon · 2 open issues
-META|2026-12-07|134,636|2026-11-20
-OVERDUE|Presión neumáticos|6d overdue|due 2026-12-01
-DUESOON|Rellenar Aceite|due in 15d|due 2026-12-22
+META|2026-12-08|134,636|2026-11-20
+OVERDUE|Presión neumáticos|7d overdue|due 2026-12-01
+DUESOON|Rellenar Aceite|due in 14d|due 2026-12-22
 ISSUE|Desabollar|To evaluate|-
 ISSUE|Kit de embrague (cambiar)|To evaluate|-
