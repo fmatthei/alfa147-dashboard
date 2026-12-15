@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13",
+  "generated_at": "2026-12-14",
   "vehicle": {
     "label": "Alfa Romeo 147",
     "current_km": 134636,
@@ -15,7 +15,7 @@
     {
       "id": "tire-pressure",
       "name": "Presión neumáticos",
-      "label": "12d overdue",
+      "label": "13d overdue",
       "due": "2026-12-01"
     }
   ],
@@ -23,7 +23,7 @@
     {
       "id": "top-up-oil",
       "name": "Rellenar Aceite",
-      "label": "due in 9d",
+      "label": "due in 8d",
       "due": "2026-12-22"
     }
   ],
